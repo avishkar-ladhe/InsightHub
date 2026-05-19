@@ -1,0 +1,55 @@
+# ==============================================
+# ENVIRONMENT & SECRETS
+# ==============================================
+.env
+.env.*
+!.env.example
+
+# ==============================================
+# PYTHON
+# ==============================================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pycache
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+.Python
+
+# ==============================================
+# DATA OUTPUTS (generated files - never commit)
+# ==============================================
+backend/preprocessed_data/
+backend/structured/
+
+# ==============================================
+# FRONTEND BUILD & DEPENDENCIES
+# ==============================================
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+frontend/.env.local
+frontend/.env.*.local
+
+# ==============================================
+# IDE & OS
+# ==============================================
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ==============================================
+# MISC
+# ==============================================
+*.log
+*.tmp
+*.bak
